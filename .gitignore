@@ -1,0 +1,35 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Relatórios/artefatos
+reports/
+allure-results/
+allure-report/
+cucumber-report*/
+screenshots/
+
+# Temporários locais
+.tmp/
+.temp-*/
+*.tmp
+*.log
+*-args-*.txt
+
+# IDEs
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# SO
+.DS_Store
+Thumbs.db
